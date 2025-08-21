@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+  padding-top: 70px; /* navbar fixed height */
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #001F3F, #008080, #FFD700, #ADD8E6);
+  background-size: 400% 400%;
+}
+.navbar{
+   background-color: #14395e;
+}
+.navbar-brand {
+  color: #f6f7f8 !important;
+  font-weight: 700;
+}
+/* Navbar text color change */
+.navbar .nav-link {
+  color: rgb(248, 244, 244) !important; /* Yahan apna desired color lagao */
+}
+
+/* Hover pe color change */
+.navbar .nav-link:hover {
+  color: rgb(85, 42, 241) !important; /* Hover ka color */
+}
+
+.btn-primary {
+    border-color: #023349;
+  color: #fcf9f6;
+  background-color: #277cfa;
+}
+
+.btn-primary:hover {
+  background-color: #9243fa;
+  color: rgb(241, 234, 234);
+  transition: background-color 0.3s ease;
+}
+
+.btn-outline-primary {
+  border-color: #023349;
+  color: #fcf9f6;
+  background-color: #277cfa;
+}
+
+.btn-outline-primary:hover {
+  background-color: #9243fa;
+  color: rgb(241, 234, 234);
+  transition: background-color 0.3s ease;
+}
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.card img {
+  height: 300px;
+  object-fit: cover;
+}
+h1{
+  color: #bccae0;
+}
+h2 {
+  color: #f5efef;
+}
+p {
+  color: rgb(9, 9, 10);
+}
+.lead{
+  color: white;
+}
+
+ul li {
+  margin-bottom: 10px;
+  color: white;
+}
